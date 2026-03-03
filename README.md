@@ -42,10 +42,11 @@ If you are developing a production application, we recommend using TypeScript wi
 
 ### 1. Clone the repository
 
-```bash
+bash
 git clone https://github.com/your-username/digital-agency-landing-page.git
 cd digital-agency-landing-page
 
+---
 
 ### Install dependencies
 npm install
@@ -54,8 +55,8 @@ npm install
 ### Run the app locally
 npm run dev
 
-
-🔑 Web3Forms Setup (Contact Form)
+---
+## 🔑 Web3Forms Setup (Contact Form)
 - To enable form submission:
 - Go to https://web3forms.com
 - Create a form and copy your access key
@@ -64,6 +65,7 @@ formData.append("access_key", "your-access-key-here");
 
 That's it! You’ll now receive form submissions via email.
 
+---
 
 src/
 ├── assets/          # Images, logos, icons
@@ -72,8 +74,9 @@ src/
 ├── main.jsx         # React entry point
 tailwind.config.js   # Tailwind setup
 
+---
 
-🌐 Deployment
+## 🌐 Deployment
 
 You can easily deploy this project on platforms like:
 - Vercel
@@ -83,21 +86,26 @@ You can easily deploy this project on platforms like:
 - To create a production build:
 npm run build
 
+---
 
-⚙️ Customization
+## ⚙️ Customization
 - Replace logos, icons, and images in /assets
 - Edit tailwind.config.js to update theme colors or fonts
 - Add/remove sections as needed in App.jsx
 
-
-📄 License
+---
+## 📄 License
 - This project is licensed under the MIT License.
 
+  ---
 
-🙌 Contributing
+
+## 🙌 Contributing
 - Contributions are welcome! Feel free to open issues or submit pull requests.
 
-💬 Feedback
+  ---
+
+## 💬 Feedback
 - If you find a bug or have a suggestion, feel free to open an issue.
 - Made with ❤️ using React & Tailwind.
   
